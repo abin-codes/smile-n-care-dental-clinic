@@ -178,8 +178,8 @@ export function Footer() {
         <div className="container mx-auto px-4 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-blue-100 text-sm text-center md:text-left">
-              © 2024 Smile 'n Care. All rights reserved.
-            </p>
+  © {new Date().getFullYear()} Smile 'n Care. All rights reserved.
+</p>
             
             <div className="flex items-center gap-2 text-blue-100 text-sm">
   <span>Designed by</span>
