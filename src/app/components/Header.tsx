@@ -58,7 +58,7 @@ export function Header({ onBookAppointment }: HeaderProps) {
               className="flex items-center gap-2 cursor-pointer"
               onClick={() => handleNavClick('#home')}
             >
-              <img src={logoImg} alt="Smile 'n Care" className="h-12 w-auto" />
+              <img src={logoImg} alt="Cap&Crown" className="h-12 w-auto" />
             </motion.div>
 
             {/* Desktop Navigation */}

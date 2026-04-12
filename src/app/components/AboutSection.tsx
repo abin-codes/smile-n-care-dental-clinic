@@ -3,7 +3,7 @@ import { useInView } from 'motion/react';
 import { useRef } from 'react';
 import { Award, Users, Heart, Sparkles } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
-import AboutImg from "../../assets/aboutpic.jpg";
+import AboutImg from "../../assets/aboutpic.png";
 
 const features = [
   {
@@ -101,7 +101,7 @@ export function AboutSection() {
               
               <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
                 <p>
-                  Welcome to <span className="font-semibold text-primary">Smile 'n Care</span>, where world-class dental care meets compassionate service. Located in the heart of Kattappana, we are proud to be the region's premier multispeciality dental clinic.
+                  Welcome to <span className="font-semibold text-primary">Cap&Crown</span>, where world-class dental care meets compassionate service. Located in the heart of Kattappana, we are proud to be the region's premier multispeciality dental clinic.
                 </p>
                 <p>
                   Our team of 8+ highly qualified specialists, each with MDS degrees in their respective fields, brings together expertise across all areas of dentistry. From routine check-ups to complex surgical procedures, we provide comprehensive dental solutions under one roof.

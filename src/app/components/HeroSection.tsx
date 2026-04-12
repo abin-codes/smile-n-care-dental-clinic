@@ -21,7 +21,7 @@ export function HeroSection({ onBookAppointment, heroImage }: HeroSectionProps) 
       <div className="absolute inset-0 z-0">
         <ImageWithFallback
           src={heroImage}
-          alt="Smile 'n Care Dental Clinic"
+          alt="Cap&Crown Dental Clinic"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/60" />

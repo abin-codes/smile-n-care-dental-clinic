@@ -60,7 +60,7 @@ export function Footer() {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <img src={logoImg} alt="Smile 'n Care" className="h-16 w-auto mb-4" />
+            <img src={logoImg} alt="Cap&Crown" className="h-16 w-auto mb-4" />
             <p className="text-blue-100 leading-relaxed mb-6">
               Your trusted partner for comprehensive dental care in Kattappana. Expert specialists, modern technology, and compassionate service.
             </p>
@@ -142,7 +142,7 @@ export function Footer() {
               <div className="flex items-start gap-3">
                 <MapPin size={20} className="text-accent flex-shrink-0 mt-1" />
                 <p className="text-blue-100">
-                  Erattayar Road, Kattappana<br />
+                  Near 2nd Floor Aryas Hotel, Kattappana, <br />
                   Idukki-685508, Kerala
                 </p>
               </div>
@@ -157,15 +157,15 @@ export function Footer() {
               
               <div className="flex items-center gap-3">
                 <Phone size={20} className="text-accent flex-shrink-0" />
-                <a href="tel:+919876543210" className="text-blue-100 hover:text-white transition-colors">
-                  +91 96455 71234
+                <a href="tel:+919961781299" className="text-blue-100 hover:text-white transition-colors">
+                  +91 99617 81299
                 </a>
               </div>
               
               <div className="flex items-center gap-3">
                 <Mail size={20} className="text-accent flex-shrink-0" />
-                <a href="mailto:info@smilencare.com" className="text-blue-100 hover:text-white transition-colors">
-                  info@smilencare.com
+                <a href="mailto:info@capandcrown.com" className="text-blue-100 hover:text-white transition-colors">
+                  info@capandcrown.com
                 </a>
               </div>
             </div>
@@ -178,7 +178,7 @@ export function Footer() {
         <div className="container mx-auto px-4 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-blue-100 text-sm text-center md:text-left">
-  © {new Date().getFullYear()} Smile 'n Care. All rights reserved.
+  © {new Date().getFullYear()} Cap&Crown. All rights reserved.
 </p>
             
             <div className="flex items-center gap-2 text-blue-100 text-sm">

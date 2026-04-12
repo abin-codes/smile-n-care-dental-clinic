@@ -78,7 +78,7 @@ export function LoadingScreen() {
 
         {/* Loading text */}
         <div className="text-center">
-          <p className="text-2xl font-bold text-primary">Smile 'n Care</p>
+          <p className="text-2xl font-bold text-primary">Cap&Crown</p>
           <p className="text-sm text-muted-foreground mt-2 animate-pulse">Loading your dental experience...</p>
         </div>
       </div>

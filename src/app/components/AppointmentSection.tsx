@@ -40,7 +40,7 @@ export function AppointmentSection() {
 
     // 2. Format the WhatsApp message
     // This creates the text block that will appear in the user's WhatsApp
-    const message = `Hello! I would like to book an appointment at Smile 'n Care.
+    const message = `Hello! I would like to book an appointment at Cap&Crown.
 
 📋 *Appointment Request*
 👤 *Name:* ${formData.name}
@@ -52,7 +52,7 @@ Please confirm if this slot is available.`;
 
     // 3. WhatsApp number setup
     // Remove spaces/dashes from the number for the URL to work correctly
-    const phoneNumber = '919645571234'; // Added '91' for India country code, replace if different
+    const phoneNumber = '919961781299'; // Added '91' for India country code, replace if different
     
     // 4. Create the link and open it
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
